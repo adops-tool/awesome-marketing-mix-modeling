@@ -46,8 +46,6 @@ Every entry below is **open-source, openly published, or publicly reproducible**
 
 ![github](image/alg_R.png) [LightweightMMM](https://github.com/google/lightweight_mmm) - Google's archived lightweight Bayesian MMM library (TensorFlow Probability) implementing geometric adstock and Hill-function saturation; superseded by Meridian but still instructive.
 
-![github](image/alg_R.png) [simba-mmm](https://github.com/getsimba-ai/simba-mmm) - Open-source Bayesian marketing mix modeling platform built on PyMC-Marketing for media attribution, budget optimization, and scenario planning.
-
 ![github](image/alg_R.png) [VEX-MMM](https://github.com/hammer-mt/VEX-MMM) - Open-source marketing mix modeling codebase powering vexpower.com.
 
 ### Composable & lightweight libraries
@@ -461,8 +459,6 @@ Every entry below is **open-source, openly published, or publicly reproducible**
 ![web](image/alg_I.png) [Recast Blog](https://getrecast.com/blog) - Opinionated, technical essays on MMM practice: saturation curves, channel interactions, budget allocation, and the limits of deterministic last-click measurement.
 
 ![web](image/alg_I.png) [Marketing Triangulation](https://marketingtriangulation.com/) - Practitioner articles on combining MMM, incrementality tests and attribution, with sourced guides to Google Meridian, geo experiments and incremental ROAS.
-
-![web](image/alg_I.png) [Recast Research](https://research.getrecast.com) - Open research and benchmarks from the Recast team, including large-scale geo-experiment simulation studies with reproducible code.
 
 ![web](image/alg_I.png) [PyMC Labs Blog](https://www.pymc-labs.com) - Applied Bayesian case studies and launches from the PyMC Labs team, including funnel-aware MMMs and `do`-operator causal analysis with PyMC-Marketing.
 
